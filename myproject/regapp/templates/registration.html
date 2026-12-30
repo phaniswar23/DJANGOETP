@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Participant Registration</title>
+</head>
+<body>
+
+<h1>Workshop Registration Form</h1>
+
+<h2>Selected Workshop: {{ workshop.name }}</h2>
+
+<p>Venue: {{ workshop.venue }}</p>
+
+<p>Available Seats: {{ workshop.seats_available }}</p>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">Submit Registration</button>
+
+</form>
+
+<br>
+
+<a href="{% url 'home' %}">Back to Workshops</a>
+
+
+</body>
+</html>

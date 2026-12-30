@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Available Workshops</title>
+</head>
+<body>
+
+<h1>Workshop Registration System</h1>
+<h2>Available Workshops</h2>
+
+{% for workshop in workshops %}
+
+    <h3>{{ workshop.name }}</h3>
+
+    <p>Venue: {{ workshop.venue }}</p>
+
+    <p>Available Seats: {{ workshop.seats_available }}</p>
+
+    <a href="{% url 'register' workshop.id %}">
+        <button>Register Now</button>
+    </a>
+
+    <hr>
+
+{% empty %}
+
+    <p>No workshops available.</p>
+
+{% endfor %}
+
+
+</body>
+</html>

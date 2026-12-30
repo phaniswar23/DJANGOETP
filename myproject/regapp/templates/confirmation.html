@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Registration Confirmation</title>
+</head>
+<body>
+
+<h1>Registration Successful!</h1>
+
+<h2>Thank You, {{ participant.participant_name }}!</h2>
+
+<p>Your workshop registration has been completed successfully.</p>
+
+<h3>Participant Details</h3>
+
+<p>Name: {{ participant.participant_name }}</p>
+
+<p>Email: {{ participant.email }}</p>
+
+<h3>Workshop Details</h3>
+
+<p>Workshop: {{ participant.workshop.name }}</p>
+
+<p>Venue: {{ participant.workshop.venue }}</p>
+
+<br>
+
+<a href="{% url 'home' %}">Back to Workshops</a>
+
+
+</body>
+</html>
