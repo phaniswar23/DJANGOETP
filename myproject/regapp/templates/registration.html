@@ -15,7 +15,7 @@
 <p>Available Seats: {{ workshop.seats_available }}</p>
 
 <form method="POST">
-
+    
     {% csrf_token %}
 
     {{ form.as_p }}
